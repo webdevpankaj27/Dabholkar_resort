@@ -146,7 +146,7 @@ function renderVillaCards(p) {
           ${extraBedHTML}
         </div>
         <div class="villa-card-actions">
-          <button class="btn-view-details" onclick="alert('Details coming soon')">View Details</button>
+          <button class="btn-view-details" data-home="${key}">View Details</button>
           <button class="btn-book-now"     data-home="${key}">Book Now</button>
         </div>
       </div>`;
@@ -159,8 +159,18 @@ function renderVillaCards(p) {
   if (countEl) countEl.textContent = `Showing ${count} ${count === 1 ? 'villa' : 'villas'}`;
 }
 
-/* ── Book Now Button Handler ────────────── */
+/* ── View Details + Book Now Handlers ───── */
 function setupBookNowButtons(params) {
+  // View Details
+  document.querySelectorAll('.btn-view-details').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const homeKey = btn.dataset.home;
+      renderDetailsModal(homeKey);
+      openModal(document.getElementById('detailsModal'));
+    });
+  });
+
+  // Book Now
   document.querySelectorAll('.btn-book-now').forEach(btn => {
     btn.addEventListener('click', () => {
       const homeKey = btn.dataset.home;
