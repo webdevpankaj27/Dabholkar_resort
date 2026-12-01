@@ -43,13 +43,13 @@ const SEASONS = [
   {
     name: 'Current Season', label: '🌿 Current Season',
     start: { month: 11, day: 12 }, end: { month: 12, day: 20 },
-    rates: { ekaant:1, niwaant:11700, nishant:7500, nitaant:7500, savali:18000, sushaant:11700 }
+    rates: { ekaant:7500, niwaant:11700, nishant:7500, nitaant:7500, savali:18000, sushaant:11700 }
   },
   // Dec 20 - Jan 5 (peak - double price)
   {
     name: 'Peak Season', label: '🎄 Peak Season',
     start: { month: 12, day: 20 }, end: { month: 1, day: 5 },
-    rates: { ekaant:1, niwaant:23400, nishant:15000, nitaant:15000, savali:36000, sushaant:23400 }
+    rates: { ekaant:15000, niwaant:23400, nishant:15000, nitaant:15000, savali:36000, sushaant:23400 }
   }
   // After Jan 5 falls back to base price in HOMES
 ];
@@ -207,7 +207,7 @@ function calculateTotalPricing(homeKey, checkin, checkout, guests) {
 const HOMES = {
   ekaant: {
     name:'Ekaant', type:'Private Villa', guests:'2 Guests',
-    bed:'King Bed', size:'1200 sq ft', price:1,
+    bed:'King Bed', size:'1200 sq ft', price:12000,
     desc:'A sanctuary of solitude. Ekaant wraps you in the kind of stillness that is increasingly rare — where birdsong replaces notification chimes and time bends to your rhythm. The home opens onto a private garden where mango and coconut trees filter the morning light, and evenings are spent on your veranda watching fireflies emerge over the paddy fields.',
     images:['./assets/villa_images/ekaant/ekaant.jpeg','./assets/villa_images/ekaant/ekaant_img.jpeg','./assets/villa_images/ekaant/house_fronts.jpeg','./assets/villa_images/ekaant/house_entry.jpeg','./assets/villa_images/ekaant/bathroom.jpeg','./assets/villa_images/ekaant/bathroom2.jpeg','./assets/villa_images/ekaant/bathroom4.jpeg'],
     facilities:['Private garden terrace','Outdoor rain shower','Living area with daybed','Personal safe','In-room wardrobe','Ceiling fan & AC','Writing desk','Bluetooth speaker'],
