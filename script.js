@@ -207,7 +207,7 @@ function calculateTotalPricing(homeKey, checkin, checkout, guests) {
 const HOMES = {
   ekaant: {
     name:'Ekaant', type:'Private Villa', guests:'2 Guests',
-    bed:'King Bed', size:'1200 sq ft', price:12000,
+    bed:'King Bed', size:'1200 sq ft', price:1,
     desc:'A sanctuary of solitude. Ekaant wraps you in the kind of stillness that is increasingly rare — where birdsong replaces notification chimes and time bends to your rhythm. The home opens onto a private garden where mango and coconut trees filter the morning light, and evenings are spent on your veranda watching fireflies emerge over the paddy fields.',
     images:['./assets/villa_images/ekaant/ekaant.jpeg','./assets/villa_images/ekaant/ekaant_img.jpeg','./assets/villa_images/ekaant/house_fronts.jpeg','./assets/villa_images/ekaant/house_entry.jpeg','./assets/villa_images/ekaant/bathroom.jpeg','./assets/villa_images/ekaant/bathroom2.jpeg','./assets/villa_images/ekaant/bathroom4.jpeg'],
     facilities:['Private garden terrace','Outdoor rain shower','Living area with daybed','Personal safe','In-room wardrobe','Ceiling fan & AC','Writing desk','Bluetooth speaker'],
